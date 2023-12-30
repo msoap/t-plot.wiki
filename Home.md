@@ -1,1 +1,1 @@
-Welcome to the t-plot wiki!
+ - [Screenshots](https://github.com/msoap/t-plot/wiki/Screenshots): 
